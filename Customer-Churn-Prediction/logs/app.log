@@ -1,0 +1,159 @@
+2026-02-17 00:59:20,970 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-17 00:59:20,976 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-17 01:00:19,739 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-17 01:00:34,872 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-17 01:01:29,480 - churn_prediction - INFO - Request started
+2026-02-17 01:01:29,480 - churn_prediction - INFO - API request completed: GET /health
+2026-02-17 01:01:29,480 - churn_prediction - INFO - Request completed
+2026-02-17 01:01:40,565 - churn_prediction - INFO - Request started
+2026-02-17 01:01:40,568 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';--]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 01:01:40,574 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 01:01:40,575 - churn_prediction - INFO - Request completed
+2026-02-17 01:02:44,899 - churn_prediction - INFO - Request started
+2026-02-17 01:02:44,901 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';--]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 01:02:44,903 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 01:02:44,905 - churn_prediction - INFO - Request completed
+2026-02-17 01:09:01,228 - churn_prediction - INFO - Request started
+2026-02-17 01:09:01,230 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';--]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 01:09:01,234 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 01:09:01,237 - churn_prediction - INFO - Request completed
+2026-02-17 01:09:24,878 - churn_prediction - INFO - Request started
+2026-02-17 01:09:24,881 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 01:09:24,883 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 01:09:24,884 - churn_prediction - INFO - Request completed

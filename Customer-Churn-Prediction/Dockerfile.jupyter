@@ -1,0 +1,11 @@
+# Jupyter environment for Customer Churn Prediction (development/analysis)
+#
+# Used by the `jupyter` service in docker-compose.yml.
+
+FROM jupyter/scipy-notebook:python-3.9
+
+COPY requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt
+
+WORKDIR /home/jovyan/work
+

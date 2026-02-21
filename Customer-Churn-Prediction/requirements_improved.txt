@@ -1,0 +1,30 @@
+# Core Data Science Libraries
+pandas==1.5.3
+numpy==1.24.3
+scikit-learn==1.2.2
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Class Imbalance Handling
+imbalanced-learn==0.10.1
+
+# Model Explainability
+shap==0.41.0
+
+# Web Framework (for API)
+flask==2.3.2
+flask-cors==4.0.0
+
+# Data Visualization
+plotly==5.14.1
+bokeh==3.1.1
+
+# Utilities
+joblib==1.2.0
+pickle5==0.0.12
+gunicorn==21.2.0
+
+# Development & Testing
+pytest==7.3.1
+jupyter==1.0.0
+ipykernel==6.23.1

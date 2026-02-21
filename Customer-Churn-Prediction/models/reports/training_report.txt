@@ -1,0 +1,43 @@
+CUSTOMER CHURN PREDICTION - TRAINING REPORT
+============================================================
+
+Training Date: 2026-02-16 23:15:53
+
+DATASET INFORMATION:
+------------------------------
+Test samples: 1409
+Features: 39
+Test churn rate: 26.54%
+
+MODEL PERFORMANCE:
+------------------------------
+                     accuracy  precision  recall      f1  roc_auc  cv_score
+XGBoost                0.7984     0.6630  0.4893  0.5631   0.8453    0.8460
+Logistic Regression    0.8006     0.6598  0.5134  0.5774   0.8419    0.8454
+Gradient Boosting      0.7956     0.6693  0.4545  0.5414   0.8388    0.8437
+Random Forest          0.7949     0.6534  0.4840  0.5561   0.8372    0.8406
+Decision Tree          0.7906     0.6238  0.5321  0.5743   0.8208    0.8238
+
+BEST MODEL: XGBoost
+------------------------------
+accuracy: 0.7984
+precision: 0.6630
+recall: 0.4893
+f1: 0.5631
+roc_auc: 0.8453
+cv_score: 0.8460
+
+BEST MODEL PARAMETERS:
+------------------------------
+learning_rate: 0.1
+max_depth: 3
+n_estimators: 100
+subsample: 1.0
+
+RECOMMENDATIONS:
+------------------------------
+1. Deploy the best model for production use
+2. Monitor model performance regularly
+3. Retrain model quarterly with new data
+4. Consider ensemble methods for improved performance
+5. Focus on recall if catching churners is priority

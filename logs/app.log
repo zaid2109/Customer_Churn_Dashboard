@@ -1,0 +1,107 @@
+2026-02-17 00:55:31,323 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-17 00:55:31,328 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-17 00:55:41,133 - churn_prediction - INFO - Request started
+2026-02-17 00:55:41,134 - churn_prediction - INFO - API request completed: GET /health
+2026-02-17 00:55:41,134 - churn_prediction - INFO - Request completed
+2026-02-17 00:55:54,204 - churn_prediction - INFO - Request started
+2026-02-17 00:55:54,205 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';--]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 00:55:54,291 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 00:55:54,291 - churn_prediction - INFO - Request completed
+2026-02-17 00:56:28,547 - churn_prediction - INFO - Request started
+2026-02-17 00:56:28,548 - churn_prediction - INFO - Request completed
+2026-02-17 00:56:28,688 - churn_prediction - INFO - Request started
+2026-02-17 00:56:28,690 - churn_prediction - INFO - Request completed
+2026-02-17 00:57:11,066 - churn_prediction - INFO - Request started
+2026-02-17 00:57:11,067 - churn_prediction - INFO - Request completed
+2026-02-17 00:57:11,208 - churn_prediction - INFO - Request started
+2026-02-17 00:57:11,209 - churn_prediction - INFO - Request completed
+2026-02-17 00:59:24,456 - churn_prediction - INFO - Request started
+2026-02-17 00:59:24,457 - churn_prediction - INFO - API request completed: GET /health
+2026-02-17 00:59:24,457 - churn_prediction - INFO - Request completed
+2026-02-17 00:59:33,401 - churn_prediction - INFO - Request started
+2026-02-17 00:59:33,403 - churn_prediction - ERROR - Prediction error: Prediction processing failed
+Traceback (most recent call last):
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\api.py", line 307, in predict_single
+    sanitized_data = sanitizer.sanitize_record(data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 657, in sanitize_record
+    sanitized[key] = self.sanitize_string(value)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\Desktop\Customer Churn Model\Customer-Churn-Prediction\src\validation.py", line 620, in sanitize_string
+    value = re.sub(r"([';--]|/\*|\*/)", '', value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 186, in sub
+    return _compile(pattern, flags).sub(repl, string, count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\__init__.py", line 307, in _compile
+    p = _compiler.compile(pattern, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_compiler.py", line 750, in compile
+    p = _parser.parse(p, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 979, in parse
+    p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 862, in _parse
+    p = _parse_sub(source, state, sub_verbose, nested + 1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 460, in _parse_sub
+    itemsappend(_parse(source, state, verbose, nested + 1,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mohdz\AppData\Local\Programs\Python\Python312\Lib\re\_parser.py", line 617, in _parse
+    raise source.error(msg, len(this) + 1 + len(that))
+re.error: bad character range ;-- at position 3
+2026-02-17 00:59:33,405 - churn_prediction - INFO - API request completed: POST /predict
+2026-02-17 00:59:33,405 - churn_prediction - INFO - Request completed
+2026-02-20 01:47:57,783 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-20 01:48:51,245 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-20 01:48:51,247 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-20 01:51:07,442 - churn_prediction - INFO - Request started
+2026-02-20 01:51:07,524 - churn_prediction - INFO - Request completed
+2026-02-20 01:51:09,651 - churn_prediction - INFO - Request started
+2026-02-20 01:51:09,652 - churn_prediction - INFO - Request completed
+2026-02-20 01:54:00,660 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-20 01:54:00,665 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-20 01:55:42,321 - churn_prediction - INFO - Request started
+2026-02-20 01:55:42,322 - churn_prediction - INFO - Request completed
+2026-02-20 01:55:57,202 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-20 01:55:57,205 - churn_prediction - INFO - Starting Churn Prediction API
+2026-02-20 01:57:09,615 - churn_prediction - ERROR - Failed to connect to Redis: Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.
+2026-02-20 01:57:09,628 - churn_prediction - INFO - Starting Churn Prediction API
